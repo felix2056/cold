@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuiltByCold — Personal Brand Websites by Cold</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&amp;family=Urbanist:ital,wght@0,100..900;1,100..900&amp;display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <aside class="social-rail" aria-label="Social links">
+        <div class="social-rail__line"></div>
+        <a href="https://github.com" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                    d="M12 2C6.48 2 2 6.59 2 12.24c0 4.52 2.87 8.36 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .08 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.11-.26-.45-1.31.1-2.74 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.36 1.91-1.33 2.75-1.05 2.75-1.05.55 1.43.21 2.48.1 2.74.64.72 1.03 1.63 1.03 2.75 0 3.93-2.33 4.8-4.56 5.05.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.24C22 6.59 17.52 2 12 2Z" />
+            </svg>
+        </a>
+        <a href="https://dribbble.com" aria-label="Dribbble">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M7.2 5.5C10.7 9.7 13.4 14.5 15.1 18.9"></path>
+                <path d="M4 11.7c4.1-.2 8.1-.9 12.1-2.3 1.4-.5 2.7-1.1 4-1.8"></path>
+                <path d="M10.2 20.7c1.3-3 3.7-5.7 7.2-6.6 1-.3 1.9-.5 2.9-.5"></path>
+            </svg>
+        </a>
+        <a href="https://figma.com" aria-label="Figma">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                    d="M9 2a4 4 0 0 0 0 8h3V2H9Zm0 10a4 4 0 1 0 0 8 4 4 0 0 0 4-4v-4H9Zm0-2h3V6h-3a2 2 0 1 0 0 4Zm6-8h-3v8h3a4 4 0 1 0 0-8Zm0 10h-3v4a4 4 0 1 0 4-4Z">
+                </path>
+            </svg>
+        </a>
+    </aside>
+
+    <div class="page">
+        <div class="page-ornament page-ornament--top-right"></div>
+        <div class="page-ornament page-ornament--mid-right"></div>
+        <div class="page-ornament page-ornament--left-about"></div>
+        <div class="page-ornament page-ornament--far-right"></div>
+        <div class="dots dots--projects-left" aria-hidden="true"></div>
+        <div class="dots dots--skills-top" aria-hidden="true"></div>
+        <div class="dots dots--skills-mid" aria-hidden="true"></div>
+        <div class="dots dots--about" aria-hidden="true"></div>
+        <div class="dots dots--about-low" aria-hidden="true"></div>
+        <div class="dots dots--contact" aria-hidden="true"></div>
+
+        <header class="site-header">
+            <a class="brand" href="#home">
+                <span class="brand__mark" aria-hidden="true"></span>
+                <span>BuiltByCold</span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+                <a class="site-nav__link is-active" href="#home"><span class="hash">#</span>home</a>
+                <a class="site-nav__link" href="#works"><span class="hash">#</span>works</a>
+                <a class="site-nav__link" href="#about"><span class="hash">#</span>about-me</a>
+                <a class="site-nav__link" href="#contacts"><span class="hash">#</span>contacts</a>
+                <a class="site-nav__lang" href="#home">EN</a>
+                <div class="site-nav__socials" aria-label="Social links">
+                    <a href="https://github.com" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2C6.48 2 2 6.59 2 12.24c0 4.52 2.87 8.36 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .08 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.11-.26-.45-1.31.1-2.74 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.36 1.91-1.33 2.75-1.05 2.75-1.05.55 1.43.21 2.48.1 2.74.64.72 1.03 1.63 1.03 2.75 0 3.93-2.33 4.8-4.56 5.05.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.24C22 6.59 17.52 2 12 2Z" />
+                        </svg>
+                    </a>
+                    <a href="https://dribbble.com" aria-label="Dribbble">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M7.2 5.5C10.7 9.7 13.4 14.5 15.1 18.9"></path>
+                            <path d="M4 11.7c4.1-.2 8.1-.9 12.1-2.3 1.4-.5 2.7-1.1 4-1.8"></path>
+                            <path d="M10.2 20.7c1.3-3 3.7-5.7 7.2-6.6 1-.3 1.9-.5 2.9-.5"></path>
+                        </svg>
+                    </a>
+                    <a href="https://figma.com" aria-label="Figma">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M9 2a4 4 0 0 0 0 8h3V2H9Zm0 10a4 4 0 1 0 0 8 4 4 0 0 0 4-4v-4H9Zm0-2h3V6h-3a2 2 0 1 0 0 4Zm6-8h-3v8h3a4 4 0 1 0 0-8Zm0 10h-3v4a4 4 0 1 0 4-4Z" />
+                        </svg>
+                    </a>
+                </div>
+            </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+            </button>
+        </header>
+
+        <main>
+            <section class="hero" id="home">
+                <div class="hero__copy">
+                    <h1 class="hero__title">
+                        Cold is a <span class="accent">web designer</span> and <span class="accent">full-stack developer</span>
+                    </h1>
+                    <p class="hero__body">
+                        I design and build authority &amp; premium personal brand websites for experts and creators.
+                    </p>
+                    <a class="button-outline" href="#contacts">Work with Cold →</a>
+                </div>
+
+                <div class="hero__art">
+                    <div class="squares" aria-hidden="true"><span></span></div>
+                    <div class="dots dots--hero" aria-hidden="true"></div>
+                    <div class="hero__photo-wrap">
+                        <img class="hero__photo" src="/assets/images/cold-nobg.png" alt="Portrait of Cold">
+                    </div>
+                    <div class="status">
+                        <span class="status__indicator"></span>
+                        <span>Currently building new personal brand concept sites</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quote" aria-label="Quote">
+                <div class="quote__box">
+                    <span class="quote__mark quote__mark--open">"</span>
+                    <span class="quote__text">Your website should look as serious as your expertise</span>
+                    <span class="quote__mark quote__mark--close">"</span>
+                </div>
+                <div class="quote__author">- Cold, BuiltByCold</div>
+            </section>
+
+            <section class="section section--services" id="services">
+                <div class="section__header section__header--stack">
+                    <h2 class="section__title"><span class="hash">#</span>services</h2>
+                    <p class="section__lead">What I Build</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-card__index">Service 1</div>
+                        <h3 class="service-card__title">Personal Brand Websites</h3>
+                        <p class="service-card__description">
+                            Modern websites for authors, speakers, coaches, and creators who want a professional online home for their work.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__index">Service 2</div>
+                        <h3 class="service-card__title">Authority Platforms</h3>
+                        <p class="service-card__description">
+                            Websites designed to showcase achievements, media appearances, books, and expertise in a way that builds trust and credibility.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__index">Service 3</div>
+                        <h3 class="service-card__title">Website Concepts</h3>
+                        <p class="service-card__description">
+                            Fully designed website concepts created before outreach, allowing clients to see the vision of their online presence immediately.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__index">Service 4</div>
+                        <h3 class="service-card__title">Website Support &amp; Hosting</h3>
+                        <p class="service-card__description">
+                            Reliable hosting, updates, and technical support to keep your website fast, secure, and running smoothly.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="works">
+                <div class="section__header">
+                    <h2 class="section__title"><span class="hash">#</span>projects</h2>
+                    <a class="section__action" href="projects.html">View more concept sites ---&gt;</a>
+                </div>
+
+                <div class="projects">
+                    <article class="project-card project-card--chertnodes">
+                        <div class="project-card__preview">
+                            <span class="preview-badge">allisonwilliams.com (concept)</span>
+                            <div class="preview-title"><span class="preview-title--orange">Allison</span><span
+                                    class="preview-title--white">Williams</span></div>
+                            <div class="preview-caption">Family law authority website</div>
+                            <div class="preview-pills">
+                                <span>Authority</span>
+                                <span>Speaking</span>
+                                <span>Case Studies</span>
+                            </div>
+                        </div>
+                        <div class="project-card__stack">HTML CSS JavaScript · Static</div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Allison C. Williams — Concept Site</h3>
+                            <p class="project-card__description">Personal brand website for an award‑winning New Jersey
+                                family law attorney.</p>
+                            <div class="project-card__actions">
+                                <a class="mini-button mini-button--primary" href="#contacts">Discuss a similar build</a>
+                                <a class="mini-button" href="#about">About the approach</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card--protectx">
+                        <div class="project-card__preview">
+                            <div class="protect-lines">
+                                <span></span>
+                                <i></i>
+                                <b></b>
+                            </div>
+                            <div class="protect-brand"><span>Law Firm</span><span>Mentor</span></div>
+                            <div class="protect-sub">Business coaching for law firm owners</div>
+                        </div>
+                        <div class="project-card__stack">Next.js React TypeScript · CMS</div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Law Firm Mentor — Concept Site</h3>
+                            <p class="project-card__description">Authority site for a coaching brand that helps law firm
+                                owners grow and systemize their firms.</p>
+                            <div class="project-card__actions">
+                                <a class="mini-button mini-button--primary" href="#contacts">Discuss a similar build</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card--kahoot">
+                        <div class="project-card__preview">
+                            <div class="kahoot-bg"></div>
+                            <div class="kahoot-brand">Author<small>&amp; Creator</small></div>
+                        </div>
+                        <div class="project-card__stack">HTML CSS JS · Landing</div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Author &amp; Course Creator — Concept Site</h3>
+                            <p class="project-card__description">Launch‑ready sales page for an expert’s flagship book,
+                                courses, and lead magnets.</p>
+                            <div class="project-card__actions">
+                                <a class="mini-button mini-button--primary" href="#contacts">Discuss a similar build</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <div class="section__header">
+                    <h2 class="section__title"><span class="hash">#</span>skills</h2>
+                </div>
+
+                <div class="skills-layout">
+                    <div class="skills-ornaments" aria-hidden="true">
+                        <div class="outline-box outline-box--one"></div>
+                        <div class="outline-box outline-box--two"></div>
+                        <div class="skill-squares"></div>
+                    </div>
+
+                    <div class="skills-grid">
+                        <article class="skills-card skills-card--languages">
+                            <h3>Languages</h3>
+                            <p>HTML CSS<br>JavaScript TypeScript</p>
+                        </article>
+                        <article class="skills-card skills-card--databases">
+                            <h3>Databases</h3>
+                            <p>PostgreSQL Supabase<br>MongoDB<br>MySQL</p>
+                        </article>
+                        <article class="skills-card skills-card--tools">
+                            <h3>Tools</h3>
+                            <p>Figma VSCode Git<br>Linux Static Hosting<br>Docker</p>
+                        </article>
+                        <article class="skills-card skills-card--other">
+                            <h3>Other</h3>
+                            <p>Design Systems<br>Responsive Layouts<br>Copy, UX Refinement<br> &amp; SEO</p>
+                        </article>
+                        <article class="skills-card skills-card--frameworks">
+                            <h3>Frameworks</h3>
+                            <p>Next.js React<br>Vue.js Astro Tailwind<br>Express.js</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="about">
+                <div class="section__header">
+                    <h2 class="section__title"><span class="hash">#</span>about-me</h2>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p class="eyebrow">Hello, I'm Cold.</p>
+                        <div class="copy-block">
+                            <p>
+                                I design and build premium personal brand websites for creators, authors, coaches,
+                                consultants, and other experts who need a professional online home for their work.
+                            </p>
+                            <p>
+                                My work sits at the intersection of design, storytelling, and digital credibility. 
+                                I build websites that help experts showcase their work, establish authority, and create a central hub for their audience.
+                            </p>
+                            <p>
+                                Every project begins with research — understanding the person behind the brand, their achievements, and the audience they serve.
+                                The result is a website that feels intentional, polished, and built to represent a serious professional presence online.
+                            </p>
+                        </div>
+                        <div class="button-row">
+                            <a class="button-outline button-outline--arrow" href="projects.html">See concept sites</a>
+                        </div>
+                    </div>
+
+                    <div class="about-art">
+                        <div class="about__photo-wrap">
+                            <img class="about__photo" src="assets/images/cold2-nobg.png" alt="Portrait of Cold">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section--why" id="why-builtbycold">
+                <div class="section__header section__header--stack">
+                    <h2 class="section__title"><span class="hash">#</span>why-builtbycold</h2>
+                    <p class="section__lead">Why BuiltByCold Exists</p>
+                </div>
+
+                <div class="why-layout">
+                    <article class="why-card why-card--statement">
+                        <p class="why-card__line">
+                            Many talented creators and professionals still don&apos;t have a strong personal website.
+                        </p>
+                        <p class="why-card__line">
+                            They rely on scattered social profiles, marketplace pages, or third-party platforms.
+                        </p>
+                        <p class="why-card__focus">BuiltByCold exists to change that.</p>
+                    </article>
+
+                    <article class="why-card why-card--body">
+                        <p class="why-card__body">
+                            By designing thoughtful, high-quality websites tailored to each person&apos;s work, I help experts present themselves online with the same level of professionalism they bring to their craft.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="contacts">
+                <div class="section__header">
+                    <h2 class="section__title"><span class="hash">#</span>contacts</h2>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-copy">
+                        If you're an expert or creator who needs a premium personal brand website, let’s talk about your
+                        next build.
+                    </div>
+
+                    <aside class="contact-card">
+                        <h3>Message Cold</h3>
+                        <div class="contact-list">
+                            <a class="contact-item" href="https://discord.com">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M19.54 5.34A16.4 16.4 0 0 0 15.5 4l-.2.4c1.6.4 2.34 1 2.34 1a11.2 11.2 0 0 0-3.64-1.12 12.4 12.4 0 0 0-4 0A11.2 11.2 0 0 0 6.36 5.4s.8-.64 2.52-1.06L8.68 4a16.1 16.1 0 0 0-4.04 1.34C2.1 9.14 1.4 12.86 1.65 16.54A16.5 16.5 0 0 0 6.6 19l1.2-1.96c-.66-.24-1.3-.54-1.9-.9.16.12.32.22.5.32 2.4 1.12 5 1.12 7.2 0 .18-.1.34-.2.5-.32-.6.36-1.24.66-1.9.9L13.4 19a16.4 16.4 0 0 0 4.96-2.46c.3-4.26-.52-7.96-1.82-11.2ZM8.8 14.3c-.7 0-1.3-.66-1.3-1.48 0-.82.56-1.48 1.3-1.48.74 0 1.3.66 1.3 1.48 0 .82-.56 1.48-1.3 1.48Zm6.4 0c-.7 0-1.3-.66-1.3-1.48 0-.82.56-1.48 1.3-1.48.74 0 1.3.66 1.3 1.48 0 .82-.56 1.48-1.3 1.48Z" />
+                                </svg>
+                                <span>Discord (on request)</span>
+                            </a>
+                            <a class="contact-item" href="mailto:cold@builtbycold.com">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13Zm2 .26v.38l7 4.67 7-4.67v-.38a.5.5 0 0 0-.5-.5h-13a.5.5 0 0 0-.5.5Zm14 2.67-6.45 4.3a1 1 0 0 1-1.1 0L5 8.43v10.07c0 .28.22.5.5.5h13a.5.5 0 0 0 .5-.5V8.43Z" />
+                                </svg>
+                                <span>Email Cold</span>
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="site-footer__top">
+                <div class="footer-brand">
+                    <div class="footer-brand__row">
+                        <a class="brand" href="#home">
+                            <span class="brand__mark" aria-hidden="true"></span>
+                            <span>BuiltByCold</span>
+                        </a>
+                        <span>cold@builtbycold.com</span>
+                    </div>
+                    <div>Premium personal brand websites for experts and creators</div>
+                </div>
+
+                <div class="footer-socials">
+                    <div class="footer-socials__title">Media</div>
+                    <div class="footer-socials__row">
+                        <a href="https://github.com" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 2C6.48 2 2 6.59 2 12.24c0 4.52 2.87 8.36 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .08 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.11-.26-.45-1.31.1-2.74 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.36 1.91-1.33 2.75-1.05 2.75-1.05.55 1.43.21 2.48.1 2.74.64.72 1.03 1.63 1.03 2.75 0 3.93-2.33 4.8-4.56 5.05.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.24C22 6.59 17.52 2 12 2Z" />
+                            </svg>
+                        </a>
+                        <a href="https://figma.com" aria-label="Figma">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M9 2a4 4 0 0 0 0 8h3V2H9Zm0 10a4 4 0 1 0 0 8 4 4 0 0 0 4-4v-4H9Zm0-2h3V6h-3a2 2 0 1 0 0 4Zm6-8h-3v8h3a4 4 0 1 0 0-8Zm0 10h-3v4a4 4 0 1 0 4-4Z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://discord.com" aria-label="Discord">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19.54 5.34A16.4 16.4 0 0 0 15.5 4l-.2.4c1.6.4 2.34 1 2.34 1a11.2 11.2 0 0 0-3.64-1.12 12.4 12.4 0 0 0-4 0A11.2 11.2 0 0 0 6.36 5.4s.8-.64 2.52-1.06L8.68 4a16.1 16.1 0 0 0-4.04 1.34C2.1 9.14 1.4 12.86 1.65 16.54A16.5 16.5 0 0 0 6.6 19l1.2-1.96c-.66-.24-1.3-.54-1.9-.9.16.12.32.22.5.32 2.4 1.12 5 1.12 7.2 0 .18-.1.34-.2.5-.32-.6.36-1.24.66-1.9.9L13.4 19a16.4 16.4 0 0 0 4.96-2.46c.3-4.26-.52-7.96-1.82-11.2ZM8.8 14.3c-.7 0-1.3-.66-1.3-1.48 0-.82.56-1.48 1.3-1.48.74 0 1.3.66 1.3 1.48 0 .82-.56 1.48-1.3 1.48Zm6.4 0c-.7 0-1.3-.66-1.3-1.48 0-.82.56-1.48 1.3-1.48.74 0 1.3.66 1.3 1.48 0 .82-.56 1.48-1.3 1.48Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="site-footer__bottom">&copy; Copyright 2022. Made by Cold</div>
+        </footer>
+    </div>
+    <script>
+    (function () {
+        const body = document.body;
+        const menuToggle = document.querySelector('.menu-toggle');
+        const siteNav = document.querySelector('.site-nav');
+        const navLinks = siteNav ? siteNav.querySelectorAll('a') : [];
+
+        if (!menuToggle || !siteNav) {
+            return;
+        }
+
+        function closeMenu() {
+            body.classList.remove('menu-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open menu');
+        }
+
+        function openMenu() {
+            body.classList.add('menu-open');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuToggle.setAttribute('aria-label', 'Close menu');
+        }
+
+        menuToggle.addEventListener('click', function () {
+            if (body.classList.contains('menu-open')) {
+                closeMenu();
+                return;
+            }
+
+            openMenu();
+        });
+
+        navLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 820) {
+                    closeMenu();
+                }
+            });
+        });
+
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 820) {
+                closeMenu();
+            }
+        });
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closeMenu();
+            }
+        });
+    }());
+
+    (function () {
+        const quoteSection = document.querySelector('.quote');
+        const quoteText = document.querySelector('.quote__text');
+        const quoteAuthor = document.querySelector('.quote__author');
+
+        if (!quoteSection || !quoteText || !quoteAuthor) {
+            return;
+        }
+
+        const quotes = [
+            {
+                text: 'Your website should look as serious as your expertise',
+                author: '- Cold, BuiltByCold'
+            },
+            {
+                text: 'If people have to piece your credibility together from five different platforms, the website is doing too little',
+                author: '- Brand strategist'
+            },
+            {
+                text: 'Books, speaking features, media, testimonials: they should live in one place, not inside screenshots and scattered links',
+                author: '- Author building authority'
+            },
+            {
+                text: 'A strong personal website should answer "Why should I trust you?" before the visitor even thinks to ask',
+                author: '- Consultant with a premium offer'
+            },
+            {
+                text: 'A website is your 24/7 salesperson',
+                author: '- Creator with a premium offer'
+            },
+            {
+                text: 'With great power comes great electricity bill',
+                author: '- Dr. Who'
+            },
+            {
+                text: 'My Instagram bio is not a website, unfortunately',
+                author: '- Every expert eventually'
+            }
+        ];
+
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const rotationDelay = 5200;
+        const transitionDelay = 220;
+        let currentIndex = 0;
+        let rotationId;
+
+        function renderQuote(index) {
+            const nextQuote = quotes[index];
+            quoteText.textContent = nextQuote.text;
+            quoteAuthor.textContent = nextQuote.author;
+        }
+
+        function advanceQuote() {
+            quoteSection.classList.add('is-transitioning');
+
+            window.setTimeout(function () {
+                currentIndex = (currentIndex + 1) % quotes.length;
+                renderQuote(currentIndex);
+                quoteSection.classList.remove('is-transitioning');
+            }, transitionDelay);
+        }
+
+        renderQuote(currentIndex);
+
+        if (prefersReducedMotion.matches) {
+            return;
+        }
+
+        rotationId = window.setInterval(advanceQuote, rotationDelay);
+
+        prefersReducedMotion.addEventListener('change', function (event) {
+            if (event.matches && rotationId) {
+                window.clearInterval(rotationId);
+                rotationId = null;
+            }
+
+            if (!event.matches && !rotationId) {
+                rotationId = window.setInterval(advanceQuote, rotationDelay);
+            }
+        });
+    }());
+    </script>
+</body>
+
+</html>
